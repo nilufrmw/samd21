@@ -15,3 +15,12 @@ CTRLB
 
 #include "uart.h"
 
+/* 8N1 @9600 baud rate */
+void uart_init(void) {
+
+}
+
+/* send single character */
+void uart_send_char(char c) {
+  
+}
