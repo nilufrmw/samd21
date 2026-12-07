@@ -10,4 +10,5 @@ CTRLA
 CTRLB
   bit 16 (transmitter enable)
   bit 6 (stop bit mode):0 [1 stop bit]
+  bits 2:0 (character size): number of bits in a character, 0x0 - 8 bits
 */
