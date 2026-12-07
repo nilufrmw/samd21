@@ -3,9 +3,11 @@
 2 clocks to be enabled. 
 
 CTRLA
-  bit 30 - DORD Data Order (1 LSB transmitted first)
-  bit 28 (communication mode): 0 - asynchronous
+  bit 30 (data order): 1 LSB transmitted first
+  bit 28 (communication mode): 0 asynchronous
   bits 27-24 (frame format): 0x0
   
-
+CTRLB
+  bit 16 (transmitter enable)
+  bit 6 (stop bit mode):0 [1 stop bit]
 */
