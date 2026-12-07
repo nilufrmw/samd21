@@ -1,3 +1,4 @@
+#pragma once
 /*
 uart interfaces
   created on: 7th Dec 2026
