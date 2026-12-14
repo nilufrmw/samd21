@@ -15,8 +15,8 @@ SECTIONS
 {
   .text :
   {
-    *(.vectors) /* Vector table placed at 0x00000000 */
-    *(.text)    /* Executable instructions */ 
-    *(.rodata)  /* Read-only constants */
+    *(.vectors) /* vector table placed at 0x00000000 */
+    *(.text)    /* executable instructions */ 
+    *(.rodata)  /* read-only constants */
   } > FLASH
 }
