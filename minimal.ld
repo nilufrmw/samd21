@@ -8,7 +8,7 @@ MEMORY
   RAM   (rwx) : ORIGIN = 0x20000000, LENGTH = 16K
 }
 
-/* Stack pointer set to the top of 16 KB SRAM */
+/* stack pointer set to the top of 16 KB SRAM */
 _estack = ORIGIN(RAM) + LENGTH(RAM);
 
 SECTIONS
